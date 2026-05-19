@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>የቤቢ ምኞቴ የክርስትና ጥሪ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0f172a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Noto Serif Ethiopic', serif;
+            padding: 10px;
+        }
+
+        /* Portrait Phone Card Container */
+        .portrait-card {
+            width: 100%;
+            max-width: 450px;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            border: 3px solid #ffd700;
+        }
+
+        /* Habesha Tibeb Pattern Border */
+        .tibeb-header {
+            height: 30px;
+            background: repeating-linear-gradient(45deg, #1e40af, #1e40af 10px, #ffd700 10px, #ffd700 20px, #ffffff 20px, #ffffff 30px);
+            width: 100%;
+        }
+
+        .tibeb-footer {
+            height: 25px;
+            background: repeating-linear-gradient(45deg, #1e40af, #1e40af 10px, #ffd700 10px, #ffd700 20px, #ffffff 20px, #ffffff 30px);
+            width: 100%;
+        }
+
+        /* Image Placeholder (Landscape Rectangle Inside Portrait Card) */
+        .baby-photo-container {
+            width: 100%;
+            height: 230px;
+            background-color: #f1f5f9;
+            position: relative;
+            border-bottom: 4px solid #ffd700;
+        }
+
+        .baby-photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Typography & Content Layout */
+        .card-content {
+            padding: 25px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 38px;
+            color: #1e3a8a;
+            font-weight: 700;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .bible-verse {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #475569;
+            font-style: italic;
+            background: #f8fafc;
+            padding: 10px;
+            border-radius: 10px;
+            border-left: 4px solid #ffd700;
+            margin-bottom: 15px;
+        }
+
+        .cross-separator {
+            color: #ffd700;
+            font-size: 22px;
+            margin: 5px 0 15px 0;
+        }
+
+        .guest-line {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1e40af;
+            background-color: #eff6ff;
+            padding: 6px 20px;
+            border-radius: 30px;
+            border: 1px dashed #bfdbfe;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .main-invitation {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #334155;
+            text-align: justify;
+            text-justify: inter-word;
+            margin-bottom: 20px;
+        }
+
+        /* Address & Info Details Grid */
+        .details-box {
+            background: #f0f9ff;
+            border-radius: 12px;
+            padding: 12px 15px;
+            width: 100%;
+            border: 1px solid #bae6fd;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 8px;
+            font-size: 13px;
+            color: #0f172a;
+            line-height: 1.4;
+        }
+
+        .detail-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .detail-item i {
+            color: #0284c7;
+            margin-top: 2px;
+            font-size: 14px;
+        }
+
+        /* Countdown Style */
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .count-box {
+            background: #1e3a8a;
+            color: white;
+            padding: 6px;
+            border-radius: 8px;
+            flex: 1;
+            max-width: 75px;
+            border-bottom: 3px solid #ffd700;
+        }
+
+        .count-num {
+            display: block;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .count-label {
+            font-size: 9px;
+            color: #93c5fd;
+        }
+
+        .hosts {
+            font-size: 12px;
+            color: #475569;
+            font-weight: 700;
+            border-top: 1px solid #e2e8f0;
+            width: 100%;
+            padding-top: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portrait-card">
+        <div class="tibeb-header"></div>
+        
+        <!-- Top Landscape Image Placement -->
+        <div class="baby-photo-container">
+            <img src="baby1.jpg" alt="የህፃን ቤቢ ምኞቴ ፎቶ" onerror="this.onerror=null; this.src='https://placehold.co/600x350/e0f2fe/1e3a8a?text=baby1.jpg+ፎቶ';">
+        </div>
+
+        <div class="card-content">
+            <h1>ክርስትና</h1>
+            <p class="bible-verse">“ኢየሱስም መልሶ፦ እውነት እውነት እልሃለሁ፥ ሰው ከውሃና ከመንፈስ ካልተወለደ ወደ እግዚአብሔር መንግሥት ሊገባ አይችልም።” <br>(ዮሐንስ 3፥5)</p>
+            
+            <div class="cross-separator"><i class="fa-solid fa-cross"></i></div>
+
+            <!-- Dynamic Guest Name Row -->
+            <div class="guest-line">ለ <span id="guestNameDisplay">የተከበሩ እንግዳ</span> እና ቤተሰብ</div>
+
+            <p class="main-invitation">
+                የልጃችን <b>የህፃን ቤቢ ምኞቴ</b> የክርስትና በዓል ምክንያት በማድረግ በእለቱ ከቀኑ 7:00 ላይ ባዘጋጀነው የምሳ ፕሮግরাম ላይ ተገኝተው የደስታችን ተካፋይ እንዲሆኑ በክብር ጠርተንዎታል።
+            </p>
+
+            <!-- Address and Details Block -->
+            <div class="details-box">
+                <div class="detail-item">
+                    <i class="fa-solid fa-calendar-day"></i> 
+                    <div><strong>ቀን፦</strong> ግንቦት 19/2018 ዓ.ም</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-clock"></i> 
+                    <div><strong>ሰዓት፦</strong> ከቀኑ 7:00 ጀምሮ</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-location-dot"></i> 
+                    <div><strong>አድራሻ፦</strong> አያት 49 ከሆሴ ሪልስቴት ፊትለፊት ብሎክ 33 3ኛ ፎቅ።</div>
+                </div>
+            </div>
+
+            <!-- Live Calendar / Countdown Timer -->
+            <div class="countdown" id="timer">
+                <div class="count-box"><span class="count-num" id="days">00</span><span class="count-label">ቀናት</span></div>
+                <div class="count-box"><span class="count-num" id="hours">00</span><span class="count-label">ሰዓት</span></div>
+                <div class="count-box"><span class="count-num" id="mins">00</span><span class="count-label">ደቂቃ</span></div>
+                <div class="count-box"><span class="count-num" id="secs">00</span><span class="count-label">ሰከንድ</span></div>
+            </div>
+
+            <p class="hosts">ጠሪ አክባሪዎ፦ ምኞቴ ታደገ እና ቤተልሄም አጥናው</p>
+        </div>
+
+        <div class="tibeb-footer"></div>
+    </div>
+
+<script>
+    // 1. Script to automatically extract guest name from URL (?nm=ስም)
+    const urlParams = new URLSearchParams(window.location.search);
+    const guestName = urlParams.get('nm');
+    if (guestName) {
+        document.getElementById('guestNameDisplay').innerText = guestName;
+    }
+
+    // 2. Ethiopian Calendar Countdown Logic for Ginbot 19, 2018 EC (May 27, 2026 Gregorian)
+    const countdownDate = new Date("May 27, 2026 13:00:00").getTime();
+
+    const x = setInterval(function() {
+        const now = new Date().getTime();
+        const distance = countdownDate - now;
+
+        const d = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const s = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById("days").innerHTML = d.toString().padStart(2, '0');
+        document.getElementById("hours").innerHTML = h.toString().padStart(2, '0');
+        document.getElementById("mins").innerHTML = m.toString().padStart(2, '0');
+        document.getElementById("secs").innerHTML = s.toString().padStart(2, '0');
+
+        if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("timer").innerHTML = "<div style='font-weight:bold; color:#1e3a8a;'>እንኳን አደረሳችሁ!</div>";
+        }
+    }, 1000);
+</script>
+
+</body>
+</html>

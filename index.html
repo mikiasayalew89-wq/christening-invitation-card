@@ -130,7 +130,7 @@
             padding: 12px 15px;
             width: 100%;
             border: 1px solid #bae6fd;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
             text-align: left;
         }
 
@@ -152,6 +152,29 @@
             color: #0284c7;
             margin-top: 2px;
             font-size: 14px;
+        }
+
+        /* Map Button Style */
+        .map-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 20px;
+            transition: background 0.2s;
+            box-shadow: 0 4px 6px -1px rgba(2, 132, 199, 0.3);
+        }
+
+        .map-btn:hover {
+            background: #0369a1;
         }
 
         /* Countdown Style */
@@ -214,7 +237,7 @@
             <div class="guest-line">ለ <span id="guestNameDisplay">የተከበሩ እንግዳ</span> እና ቤተሰብ</div>
 
             <p class="main-invitation">
-                የልጃችን <b>የህፃን ቤቢ ምኞቴ</b> የክርስትና በዓል ምክንያት በማድረግ በእለቱ ከቀኑ 7:00 ላይ ባዘጋጀነው የምሳ ፕሮግরাম ላይ ተገኝተው የደስታችን ተካፋይ እንዲሆኑ በክብር ጠርተንዎታል።
+                የልጃችን <b>የህፃን ቤቢ ምኞቴ</b> የክርስትና በዓል ምክንያት በማድረግ በእለቱ ከቀኑ 7:00 ላይ ባዘጋጀነው የምሳ ፕሮግራም ላይ ተገኝተው የደስታችን ተካፋይ እንዲሆኑ በክብር ጠርተንዎታል።
             </p>
 
             <!-- Address and Details Block -->
@@ -232,6 +255,11 @@
                     <div><strong>አድራሻ፦</strong> አያት 49 ከሆሴ ሪልስቴት ፊትለፊት ብሎክ 33 3ኛ ፎቅ።</div>
                 </div>
             </div>
+
+            <!-- Accurate Google Maps Link using Exact User Coordinates -->
+            <a href="https://www.google.com/maps/search/?api=1&query=9.010934,38.890864" target="_blank" class="map-btn">
+                <i class="fa-solid fa-map-location-dot"></i> ቦታውን በካርታ (Google Maps) ለመመልከት እዚህ ይጫኑ
+            </a>
 
             <!-- Live Calendar / Countdown Timer -->
             <div class="countdown" id="timer">
